@@ -53,7 +53,6 @@
 | **Login Screen** | ![Login](screenshots/01_login_screen.png) |
 | **Admin Dashboard** | ![Admin Dashboard](screenshots/02_admin_dashboard.png) |
 | **Manage Workers** | ![Manage Workers](screenshots/03_manage_workers.png) |
-| **Manage Bookings** | ![Manage Bookings](screenshots/04_manage_bookings.png) |
 | **Reports & Analytics** | ![Reports](screenshots/05_reports.png) |
 | **Manage Services** | ![Manage Services](screenshots/06_manage_services.png) |
 | **Customer Dashboard** | ![Customer Dashboard](screenshots/07_customer_dashboard.png) |

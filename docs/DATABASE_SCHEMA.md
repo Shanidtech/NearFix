@@ -111,15 +111,3 @@ Key-value application configuration parameters.
 - `value` (TEXT)
 
 ---
-
-## 3. Migration and Integrity Verification
-
-A migration script (`migrate_sqlite_to_mysql.py`) is provided:
-
-```bash
-# Verify row counts between SQLite source and MySQL target
-python migrate_sqlite_to_mysql.py --verify
-
-# Execute idempotent migration
-python migrate_sqlite_to_mysql.py
-```

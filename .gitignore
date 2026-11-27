@@ -3,6 +3,7 @@
 *.env
 !.env.example
 .streamlit/secrets.toml
+.gitignore
 
 # SQLite local databases & exports
 *.db
