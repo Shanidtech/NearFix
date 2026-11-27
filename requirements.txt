@@ -1,0 +1,8 @@
+streamlit>=1.32
+pandas>=2.0
+matplotlib>=3.7
+pymysql>=1.1.0
+python-dotenv>=1.0.0
+cryptography>=41.0.0
+bcrypt>=4.0.0
+pytest>=8.0
